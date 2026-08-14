@@ -1,4 +1,4 @@
-## 👤 高志伟 | Zhiwei Gao
+## 👤 高志伟 | Zhiwei Gao | 202412491457@nuist.edu.cn
 
 **AI 应用工程 | Agent Systems**
 
