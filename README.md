@@ -1,63 +1,25 @@
-# Zhiwei Gao
+## 👤 高志伟 | Zhiwei Gao
 
-**AI Application Engineer | Weather Intelligence | Agent Systems**
+**气象 AI | AI 应用工程 | Agent Systems**
 
-I build reliable AI applications at the intersection of meteorology, knowledge systems, and developer tools. My current focus is making AI agents complete complex coding work with testable evidence, not just convincing text.
+- 关注气象领域 AI 应用、知识系统与可靠的 Agent 工程实践。
+- 南京信息工程大学人工智能硕士在读；本科毕业于吕梁学院。
+- 目前在亚信科技实习；曾在科大讯飞实习。
+- 研究生阶段参与国家气象服务相关的 AI 业务，持续把领域知识转化为可落地的软件能力。
 
-<p>
-  <a href="https://github.com/1074739572/claude-code_exchange"><strong>Explore ProofTask</strong></a>
-  &nbsp;|&nbsp;
-  <a href="https://www.nuist.edu.cn/">Nanjing University of Information Science and Technology</a>
-  &nbsp;|&nbsp;
-  Nanjing, China
-</p>
+> 我关心的不只是 Agent 能不能持续执行，更是它能不能拿出可复现的证据证明交付正确。
 
----
+## 🧭 重点开源项目
 
-## Featured Work
+- [`ProofTask`：可验证的自主编码执行器](https://github.com/1074739572/claude-code_exchange) [![GitHub stars](https://img.shields.io/github/stars/1074739572/claude-code_exchange.svg?style=flat-square&color=3b8686)](https://github.com/1074739572/claude-code_exchange)
+  - 面向复杂代码仓库改动的 Agent Harness，将一次模糊需求收敛为可独立验收的交付单元。
+  - `Goal -> Task -> Acceptance Cases -> Test Binding -> Evidence -> Delivery`
+  - 每个 Task 绑定仓库真实收集到的测试 selector，模型不能编造验证命令。
+  - 新生成的测试必须在实现前失败；没有零退出码机器证据和严格 clean check，Task 不能完成。
+  - Goal 最终交付会重新运行所有 Task 的绑定测试，再执行全局回归，避免后续改动破坏已完成工作。
 
-### [ProofTask: verifiable autonomous coding](https://github.com/1074739572/claude-code_exchange)
+## 🔬 正在深入
 
-An Agent Harness for complex repository changes. ProofTask turns a broad request into durable, independently verifiable delivery units:
+`Goal-driven Agents` `Test Generation` `Agent Evaluation` `RAG` `Weather Intelligence`
 
-```text
-Goal -> Task -> Acceptance Cases -> Test Binding -> Evidence -> Delivery
-```
-
-What makes it different:
-
-- A Goal is decomposed into dependent Tasks with explicit Given / When / Then acceptance cases.
-- Every Task is bound to a real, collected test selector rather than a model-invented command.
-- Generated tests must fail before implementation, preventing weak tests that only confirm existing behavior.
-- A Task cannot complete without zero-exit machine evidence and an enforced clean check.
-- Final Goal delivery re-runs every Task binding before the global regression suite.
-
-`Python` `Pytest` `LLM Agents` `Task Orchestration` `Verification` `MCP`
-
----
-
-## What I Work On
-
-- **Agent engineering**: durable task state, tool permissions, context management, evaluation, and reliable recovery.
-- **Weather + AI**: applying AI to meteorological knowledge and business scenarios related to national weather services.
-- **Knowledge systems**: retrieval, structured information, and practical AI application delivery.
-
-I care about a simple engineering rule: an agent saying “done” is not a delivery signal. Reproducible evidence is.
-
----
-
-## Background
-
-| Now | Experience | Education |
-| --- | --- | --- |
-| AI graduate student at Nanjing University of Information Science and Technology | Intern at Asiainfo; previously interned at iFlytek | M.S. in Artificial Intelligence, NUIST<br>B.S., Lvliang University |
-
-During graduate study, I work on the combination of meteorology and AI. My engineering interests span AI applications, backend systems, and turning research ideas into usable software.
-
----
-
-## Currently Exploring
-
-`Goal-driven agents` `Test generation` `Agent evaluation` `RAG` `Weather intelligence`
-
-<sub>Open to thoughtful conversations about reliable agents and applied AI systems.</sub>
+<sub>📍 Nanjing, China · 欢迎交流可靠 Agent 与气象 AI 应用。</sub>
