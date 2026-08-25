@@ -9,6 +9,10 @@
 
 > 我关心的不只是 Agent 能不能持续执行，更是它能不能拿出可复现的证据证明交付正确。
 
+## 📄 简历 / Resume
+
+- [📄 下载 PDF 简历（高志伟 · AI 应用开发工程师）](https://github.com/1074739572/1074739572/blob/main/简历成品_v2.pdf)
+
 ## 🧭 重点开源项目
 
 - [`ProofTask`：可验证的自主编码执行器](https://github.com/1074739572/claude-code_exchange) [![GitHub stars](https://img.shields.io/github/stars/1074739572/claude-code_exchange.svg?style=flat-square&color=3b8686)](https://github.com/1074739572/claude-code_exchange)
