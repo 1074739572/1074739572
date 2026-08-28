@@ -11,7 +11,7 @@
 
 ## 📄 简历 / Resume
 
-- [📄 下载 PDF 简历（高志伟 · AI 应用开发工程师）](https://github.com/1074739572/1074739572/blob/main/简历成品_v2.pdf)
+- [📄 下载 PDF 简历（高志伟 · AI 应用开发工程师）](https://github.com/1074739572/1074739572/blob/main/简历成品_v5.pdf)
 
 ## 🧭 重点开源项目
 
